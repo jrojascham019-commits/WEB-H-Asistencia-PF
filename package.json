@@ -11,6 +11,8 @@
     "iniciar-tailwind": "tailwindcss init -p"
   },
   "dependencies": {
+    "@fullcalendar/react": "^6.1.20",
+    "@fullcalendar/timegrid": "^6.1.20",
     "@supabase/supabase-js": "^2.105.4",
     "date-fns": "^4.1.0",
     "lucide-react": "^1.16.0",
